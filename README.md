@@ -38,14 +38,14 @@ neoupdate /STATUS
 
 Core and data:
 
-- `org.neodos/neoget` 0.2.2 — package manager (side-by-side update)
+- `org.neodos/neoget` 0.2.3 — package manager (side-by-side update)
 - `org.neodos/datetime` 0.3.0 — date/time and timezone CLI
 - `org.neodos/tzdata` 2026.6.0 — IANA tzdata 2026f (`kind = "data"`)
 
 Recommended applications (dependencies on `nxl-*` are resolved by NeoGet):
 
-- `org.neodos/neocfg` 0.9.0 — NeoCfg control panel (`core = true`; `/REMOVE` requires `/FORCE`; About shows its version; Updates status panel)
-- `org.neodos/neoupdate` 0.1.0 — NeoDOS Update CLI (`/CHECK`, `/INSTALL`, `/ROLLBACK`, `/STATUS`; `core = true`)
+- `org.neodos/neocfg` 0.9.1 — NeoCfg control panel (`core = true`; `/REMOVE` requires `/FORCE`; About shows its version; Updates status panel)
+- `org.neodos/neoupdate` 0.1.1 — NeoDOS Update CLI (`/CHECK`, `/INSTALL`, `/ROLLBACK`, `/STATUS`; `core = true`)
 - `org.neodos/neotop` 0.1.2 — process and thread monitor
 - `org.neodos/neocurl` 0.1.8 — HTTP/HTTPS client
 - `org.neodos/nxlocale` 0.2.0 — locale manager
