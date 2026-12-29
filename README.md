@@ -35,7 +35,7 @@ Core and data:
 
 Recommended applications (dependencies on `nxl-*` are resolved by NeoGet):
 
-- `org.neodos/neocfg` 0.7.0 — NeoCfg control panel (`core = true`; `/REMOVE` requires `/FORCE`)
+- `org.neodos/neocfg` 0.8.0 — NeoCfg control panel (`core = true`; `/REMOVE` requires `/FORCE`; About shows its version)
 - `org.neodos/neotop` 0.1.2 — process and thread monitor
 - `org.neodos/neocurl` 0.1.8 — HTTP/HTTPS client
 - `org.neodos/nxlocale` 0.2.0 — locale manager
