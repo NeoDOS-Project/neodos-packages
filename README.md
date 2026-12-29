@@ -25,9 +25,25 @@ The `/KEY` option is required on images that do not ship this public key; it
 pins the repository to that key. The key replaces the previous development
 test key (key rotation).
 
-## Packages
+## Packages (15)
 
-- `org.neodos/tzdata` 2026.6.0 — IANA tzdata 2026f (`kind = "data"`)
-- `org.neodos/datetime` 0.3.0 — date/time and timezone CLI
+Core and data:
+
 - `org.neodos/neoget` 0.2.1 — package manager (side-by-side update)
-- `org.neodos/neoedit` 0.1.2 — text editor
+- `org.neodos/datetime` 0.3.0 — date/time and timezone CLI
+- `org.neodos/tzdata` 2026.6.0 — IANA tzdata 2026f (`kind = "data"`)
+
+Recommended applications:
+
+- `org.neodos/neocfg` 0.7.0 — NeoCfg control panel
+- `org.neodos/neotop` 0.1.2 — process and thread monitor
+- `org.neodos/neocurl` 0.1.8 — HTTP/HTTPS client
+- `org.neodos/nxlocale` 0.2.0 — locale manager
+- `org.neodos/certctl` 0.1.4 — trust store administration
+- `org.neodos/powercfg` 0.1.0 — power plan configuration CLI
+- `org.neodos/ipconfig` 0.1.1 — network configuration viewer
+- `org.neodos/ping` 0.1.2 — ICMP echo client
+- `org.neodos/nslookup` 0.1.2 — DNS resolver query tool
+- `org.neodos/nxverify` 0.1.3 — NXE/NXP integrity verification
+- `org.neodos/nxres` 0.1.3 — resource explorer for NXE applications
+- `org.neodos/neoedit` 0.1.2 — line-oriented text editor
