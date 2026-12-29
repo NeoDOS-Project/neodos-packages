@@ -25,7 +25,7 @@ The `/KEY` option is required on images that do not ship this public key; it
 pins the repository to that key. The key replaces the previous development
 test key (key rotation).
 
-## Packages (15)
+## Packages (20)
 
 Core and data:
 
@@ -33,7 +33,7 @@ Core and data:
 - `org.neodos/datetime` 0.3.0 — date/time and timezone CLI
 - `org.neodos/tzdata` 2026.6.0 — IANA tzdata 2026f (`kind = "data"`)
 
-Recommended applications:
+Recommended applications (dependencies on `nxl-*` are resolved by NeoGet):
 
 - `org.neodos/neocfg` 0.7.0 — NeoCfg control panel
 - `org.neodos/neotop` 0.1.2 — process and thread monitor
@@ -47,3 +47,11 @@ Recommended applications:
 - `org.neodos/nxverify` 0.1.3 — NXE/NXP integrity verification
 - `org.neodos/nxres` 0.1.3 — resource explorer for NXE applications
 - `org.neodos/neoedit` 0.1.2 — line-oriented text editor
+
+System NXL libraries (`kind = "lib"`, version major = ABI version):
+
+- `org.neodos/nxl-fs` 8.0.0 — `fs.nxl` (libneodos ABI 8)
+- `org.neodos/nxl-console` 3.0.0 — `console.nxl` (ABI 3)
+- `org.neodos/nxl-i18n` 1.0.0 — `i18n.nxl` (ABI 1)
+- `org.neodos/nxl-net` 1.0.0 — `net.nxl` (ABI 1)
+- `org.neodos/nxl-math` 4.0.0 — `math.nxl` (ABI 4)
