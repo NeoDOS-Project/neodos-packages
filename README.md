@@ -34,7 +34,7 @@ neoupdate /ROLLBACK
 neoupdate /STATUS
 ```
 
-## Packages (21)
+## Packages (22)
 
 Core and data:
 
@@ -45,7 +45,8 @@ Core and data:
 Recommended applications (dependencies on `nxl-*` are resolved by NeoGet):
 
 - `org.neodos/neocfg` 0.9.1 — NeoCfg control panel (`core = true`; `/REMOVE` requires `/FORCE`; About shows its version; Updates status panel)
-- `org.neodos/neoupdate` 0.1.1 — NeoDOS Update CLI (`/CHECK`, `/INSTALL`, `/ROLLBACK`, `/STATUS`; `core = true`)
+- `org.neodos/neoupdate` 0.2.0 — NeoDOS Update CLI (`/CHECK`, `/INSTALL`, `/BASE` A/B kernel updates with boot-ABI/ELF preflight, `/BASE /ROLLBACK`, `/ROLLBACK`, `/STATUS`, `/RECOVER`, `/HISTORY`, `/VERSION`; `core = true`)
+- `org.neodos/base` 0.58.0 — signed A/B kernel base package (`kind = "base"`, installed by `neoupdate /BASE` into the inactive ESP slot)
 - `org.neodos/neotop` 0.1.2 — process and thread monitor
 - `org.neodos/neocurl` 0.1.8 — HTTP/HTTPS client
 - `org.neodos/nxlocale` 0.2.0 — locale manager
